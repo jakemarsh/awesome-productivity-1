@@ -98,6 +98,7 @@ Tools for automating repetitive work and business processes.
 - [Power Automate](https://powerautomate.microsoft.com/) — Microsoft workflow automation service.
 - [Zapier](https://zapier.com/) — No-code automation platform.
 - [Pipedream](https://pipedream.com/) — Event-driven workflow automation.
+- [Zonewell for HighLevel](https://hl.greatwork.company/zonewell) - Zonewell maps your contacts and opportunities and adds service-area and distance checks to workflows. 14-day free trial, then $49/mo.
 
 ## Document & File Management
 
