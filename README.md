@@ -121,6 +121,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
+- [Quizferry for Google Forms](https://addons.greatwork.company/forms-from-bank) - Quizferry turns a question bank sheet, a Google Doc or pasted text into a Google Forms quiz with answer keys and points.
 
 ## Learning Resources
 
