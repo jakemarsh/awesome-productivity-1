@@ -93,6 +93,7 @@ Platforms that support teamwork and communication.
 Tools for automating repetitive work and business processes.
 
 - [IFTTT](https://ifttt.com/) — Consumer automation platform.
+- [Kioskwell for HighLevel](https://hl.greatwork.company/directory/) - Run a local business directory from your CRM: listings, claims, featured spots you sell, and every customer request in your pipeline.
 - [Make](https://www.make.com/) — Visual workflow automation platform.
 - [n8n](https://n8n.io/) — Open-source workflow automation platform.
 - [Power Automate](https://powerautomate.microsoft.com/) — Microsoft workflow automation service.
