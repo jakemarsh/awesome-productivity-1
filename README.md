@@ -74,6 +74,7 @@ Tools for focus, time tracking, and productivity optimization.
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus tracking.
+- [Tickwell for Wix](https://addons.greatwork.company/wix/timed-quizzes) - Timed quizzes and exams for Wix sites: a server-kept clock, saved answers handed in at time-up, question banks and PDF certificates.
 - [Toggl Track](https://toggl.com/track/) — Time tracking and reporting.
 - [Timeular](https://timeular.com/) — Time tracking and productivity insights.
 
