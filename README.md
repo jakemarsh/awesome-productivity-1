@@ -109,6 +109,7 @@ Tools for managing files, documents, and digital assets.
 - [Box](https://www.box.com/) — Enterprise content management platform.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted file collaboration platform.
 - [SharePoint](https://www.microsoft.com/microsoft-365/sharepoint) — Document management and collaboration platform.
+- [Syntaxwell for Google Slides](https://addons.greatwork.company/slides-code-highlight) - Syntaxwell adds colored, editable code blocks to Google Slides and Docs, with 90+ languages and 22 themes.
 
 ## AI Productivity Tools
 
