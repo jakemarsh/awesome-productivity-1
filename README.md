@@ -64,6 +64,7 @@ Scheduling and calendar management tools.
 - [Microsoft Outlook Calendar](https://outlook.office.com/) — Calendar and scheduling platform.
 - [Motion](https://www.usemotion.com/) — AI-assisted scheduling and planning.
 - [Reclaim.ai](https://reclaim.ai/) — Smart scheduling and calendar optimization.
+- [Slotkeeper for Google Forms](https://addons.greatwork.company/forms-choice-limiter) - Per-choice limits and waitlists for Google Forms: full choices disappear and return when a spot frees up.
 
 ## Time Management & Focus
 
