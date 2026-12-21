@@ -109,6 +109,7 @@ Tools for managing files, documents, and digital assets.
 - [Box](https://www.box.com/) — Enterprise content management platform.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted file collaboration platform.
 - [SharePoint](https://www.microsoft.com/microsoft-365/sharepoint) — Document management and collaboration platform.
+- [Vaultwell for Wix](https://addons.greatwork.company/wix/backup-restore) - Back up your Wix store, CMS, blog, services, plans and coupons, then restore one item or a whole collection after a preview.
 
 ## AI Productivity Tools
 
