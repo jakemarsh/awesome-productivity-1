@@ -32,6 +32,7 @@ Tools for organizing tasks, projects, priorities, and workflows.
 
 - [Asana](https://asana.com/) — Project and work management platform.
 - [ClickUp](https://clickup.com/) — Productivity and project management workspace.
+- [Due Date Reminders for Google Sheets](https://addons.greatwork.company/sheets-date-reminders) - Due Date Reminders emails people before the dates in your Google Sheet, on the day, and when a row is overdue. Each notice goes out once.
 - [Jira](https://www.atlassian.com/software/jira) — Project tracking and issue management platform.
 - [Linear](https://linear.app/) — Modern project and issue tracking platform.
 - [Microsoft Planner](https://www.microsoft.com/microsoft-365/planner) — Task management for Microsoft 365.
