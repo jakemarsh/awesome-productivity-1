@@ -58,6 +58,7 @@ Tools for capturing, organizing, and retrieving information.
 
 Scheduling and calendar management tools.
 
+- [Bookpane for Google Forms](https://addons.greatwork.company/forms-appointments) - Appointment booking for Google Forms: times from your open hours, bookings on your Google Calendar with the person invited.
 - [Calendly](https://calendly.com/) — Scheduling automation platform.
 - [Fantastical](https://flexibits.com/fantastical) — Calendar and task management application.
 - [Google Calendar](https://calendar.google.com/) — Cloud-based calendar platform.
