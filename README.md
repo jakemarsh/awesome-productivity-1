@@ -95,6 +95,7 @@ Tools for automating repetitive work and business processes.
 - [IFTTT](https://ifttt.com/) — Consumer automation platform.
 - [Make](https://www.make.com/) — Visual workflow automation platform.
 - [n8n](https://n8n.io/) — Open-source workflow automation platform.
+- [Okaypath for Wix](https://addons.greatwork.company/wix/form-approvals) - Send each Wix Forms submission to the right approvers, collect approve or reject decisions with comments, and keep a full audit trail.
 - [Power Automate](https://powerautomate.microsoft.com/) — Microsoft workflow automation service.
 - [Zapier](https://zapier.com/) — No-code automation platform.
 - [Pipedream](https://pipedream.com/) — Event-driven workflow automation.
