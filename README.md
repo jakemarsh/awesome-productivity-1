@@ -96,6 +96,7 @@ Tools for automating repetitive work and business processes.
 - [Make](https://www.make.com/) — Visual workflow automation platform.
 - [n8n](https://n8n.io/) — Open-source workflow automation platform.
 - [Power Automate](https://powerautomate.microsoft.com/) — Microsoft workflow automation service.
+- [Swathwell: Bulk Product Editor](https://greatwork.company/apps/swathwell-for-wix) - Edit Wix Stores products and variants in a spreadsheet-style grid, review every change, and undo for 30 days.
 - [Zapier](https://zapier.com/) — No-code automation platform.
 - [Pipedream](https://pipedream.com/) — Event-driven workflow automation.
 
