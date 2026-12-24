@@ -82,6 +82,7 @@ Tools for focus, time tracking, and productivity optimization.
 Platforms that support teamwork and communication.
 
 - [Discord](https://discord.com/) — Community and team communication platform.
+- [Fuzzwell for Google Sheets](https://addons.greatwork.company/sheets-fuzzy-match) - Fuzzwell matches rows of two lists in Google Sheets when the keys are typed differently, then brings over the columns you need.
 - [Google Workspace](https://workspace.google.com/) — Productivity and collaboration suite.
 - [Microsoft Teams](https://www.microsoft.com/microsoft-teams) — Team collaboration platform.
 - [Slack](https://slack.com/) — Workplace communication platform.
