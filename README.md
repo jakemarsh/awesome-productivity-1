@@ -71,6 +71,7 @@ Tools for focus, time tracking, and productivity optimization.
 
 - [Clockify](https://clockify.me/) — Time tracking platform.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
+- [Inkferry for Google Docs](https://addons.greatwork.company/docs-to-wordpress) - Inkferry publishes your Google Doc to WordPress as clean blocks, with compressed images, alt text, categories, tags and SEO fields.
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus tracking.
