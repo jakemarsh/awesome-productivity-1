@@ -104,6 +104,7 @@ Tools for automating repetitive work and business processes.
 Tools for managing files, documents, and digital assets.
 
 - [Dropbox](https://www.dropbox.com/) — Cloud file storage and collaboration.
+- [Email Clipper for Notion](https://addons.greatwork.company/gmail-to-notion) - Email Clipper for Notion saves the open Gmail email to the Notion database you choose, with every field mapped to your own properties.
 - [Google Drive](https://drive.google.com/) — Cloud storage platform.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
 - [Box](https://www.box.com/) — Enterprise content management platform.
