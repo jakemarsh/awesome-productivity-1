@@ -105,6 +105,7 @@ Tools for managing files, documents, and digital assets.
 
 - [Dropbox](https://www.dropbox.com/) — Cloud file storage and collaboration.
 - [Google Drive](https://drive.google.com/) — Cloud storage platform.
+- [Labelyard for Google Sheets](https://addons.greatwork.company/sheets-labels) - Print mailing labels, name tags, stickers and envelopes from Google Sheets. Exact-size PDFs compatible with 140+ label codes.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
 - [Box](https://www.box.com/) — Enterprise content management platform.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted file collaboration platform.
