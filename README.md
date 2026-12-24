@@ -82,6 +82,7 @@ Tools for focus, time tracking, and productivity optimization.
 Platforms that support teamwork and communication.
 
 - [Discord](https://discord.com/) — Community and team communication platform.
+- [Doorstub for Google Forms](https://addons.greatwork.company/forms-event-tickets) - Every Google Form registration gets a QR ticket from your own Gmail, and staff scan it at the door with any phone, no app needed.
 - [Google Workspace](https://workspace.google.com/) — Productivity and collaboration suite.
 - [Microsoft Teams](https://www.microsoft.com/microsoft-teams) — Team collaboration platform.
 - [Slack](https://slack.com/) — Workplace communication platform.
