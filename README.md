@@ -103,6 +103,7 @@ Tools for automating repetitive work and business processes.
 
 Tools for managing files, documents, and digital assets.
 
+- [Deckroll for Google Slides](https://addons.greatwork.company/photos-to-slides) - Turn Drive folders, Google Photos picks or local photos into a captioned Google Slides slideshow, one per slide or in grids.
 - [Dropbox](https://www.dropbox.com/) — Cloud file storage and collaboration.
 - [Google Drive](https://drive.google.com/) — Cloud storage platform.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
