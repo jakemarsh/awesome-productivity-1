@@ -85,6 +85,7 @@ Platforms that support teamwork and communication.
 - [Google Workspace](https://workspace.google.com/) — Productivity and collaboration suite.
 - [Microsoft Teams](https://www.microsoft.com/microsoft-teams) — Team collaboration platform.
 - [Slack](https://slack.com/) — Workplace communication platform.
+- [Trimwell for Google Docs](https://addons.greatwork.company/docs-page-size) - Trimwell sets any page width and height in Google Docs and checks that Docs took it. $2.99/month after a trial.
 - [Zoom](https://zoom.us/) — Video communication platform.
 - [Mattermost](https://mattermost.com/) — Open-source collaboration platform.
 
