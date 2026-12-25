@@ -81,6 +81,7 @@ Tools for focus, time tracking, and productivity optimization.
 
 Platforms that support teamwork and communication.
 
+- [Cellwell for Google Sheets](https://addons.greatwork.company/sheets-text-tools) - Text tools for Google Sheets: split names, merge columns, change case, clean, extract and random data, previewed first and undoable.
 - [Discord](https://discord.com/) — Community and team communication platform.
 - [Google Workspace](https://workspace.google.com/) — Productivity and collaboration suite.
 - [Microsoft Teams](https://www.microsoft.com/microsoft-teams) — Team collaboration platform.
