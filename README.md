@@ -108,6 +108,7 @@ Tools for managing files, documents, and digital assets.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
 - [Box](https://www.box.com/) — Enterprise content management platform.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted file collaboration platform.
+- [Rowcode for Google Sheets](https://addons.greatwork.company/sheets-bulk-qr) - Make a QR code or barcode for every Google Sheets row, print Avery labels, and keep codes that never expire.
 - [SharePoint](https://www.microsoft.com/microsoft-365/sharepoint) — Document management and collaboration platform.
 
 ## AI Productivity Tools
