@@ -83,6 +83,7 @@ Platforms that support teamwork and communication.
 
 - [Discord](https://discord.com/) — Community and team communication platform.
 - [Google Workspace](https://workspace.google.com/) — Productivity and collaboration suite.
+- [Huecount for Google Sheets](https://addons.greatwork.company/sheets-count-by-color) - Count, sum and average cells by fill or text color, including conditional formatting, with formulas that stay current.
 - [Microsoft Teams](https://www.microsoft.com/microsoft-teams) — Team collaboration platform.
 - [Slack](https://slack.com/) — Workplace communication platform.
 - [Zoom](https://zoom.us/) — Video communication platform.
