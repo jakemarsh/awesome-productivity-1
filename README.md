@@ -104,6 +104,7 @@ Tools for automating repetitive work and business processes.
 Tools for managing files, documents, and digital assets.
 
 - [Dropbox](https://www.dropbox.com/) — Cloud file storage and collaboration.
+- [Form Bugle for Google Forms](https://addons.greatwork.company/forms-chat-alerts) - Post each Google Forms response to Slack, Discord, Teams, Google Chat, Telegram or a webhook, and route it by the answers.
 - [Google Drive](https://drive.google.com/) — Cloud storage platform.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
 - [Box](https://www.box.com/) — Enterprise content management platform.
