@@ -117,6 +117,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [ChatGPT](https://chatgpt.com/) — AI assistant for writing, research, and productivity.
 - [Claude](https://claude.ai/) — AI assistant for knowledge work and analysis.
 - [Gemini](https://gemini.google.com/) — Google's AI assistant platform.
+- [Geocode & Map Addresses by Great Work](https://addons.greatwork.company/sheets-geocode) - Geocode thousands of addresses in Google Sheets, get drive times and map your rows, with no API key and no billing account.
 - [Microsoft Copilot](https://copilot.microsoft.com/) — AI assistant integrated into Microsoft products.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
