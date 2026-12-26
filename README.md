@@ -103,6 +103,7 @@ Tools for automating repetitive work and business processes.
 
 Tools for managing files, documents, and digital assets.
 
+- [Compilewell for Google Docs](https://addons.greatwork.company/docs-merge) - Compilewell merges up to 200 Google Docs into one, with headings, lists, tables and images intact.
 - [Dropbox](https://www.dropbox.com/) — Cloud file storage and collaboration.
 - [Google Drive](https://drive.google.com/) — Cloud storage platform.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
