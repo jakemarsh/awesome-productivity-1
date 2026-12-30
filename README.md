@@ -72,6 +72,7 @@ Scheduling and calendar management tools.
 Tools for focus, time tracking, and productivity optimization.
 
 - [Clockify](https://clockify.me/) — Time tracking platform.
+- [Deckdraw for Google Slides](https://addons.greatwork.company/slides-classroom-tools) - Deckdraw shuffles every slide in Google Slides and adds a name picker, random groups, timer and flashcards.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
 - [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
