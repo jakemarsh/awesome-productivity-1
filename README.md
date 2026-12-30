@@ -113,6 +113,7 @@ Tools for managing files, documents, and digital assets.
 - [Box](https://www.box.com/) — Enterprise content management platform.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted file collaboration platform.
 - [SharePoint](https://www.microsoft.com/microsoft-365/sharepoint) — Document management and collaboration platform.
+- [Stepkiln for Framer](https://addons.greatwork.company/framer-forms) - Stepkiln for Framer builds multi-step forms with conditional logic, live totals and uploads, then sends answers to email, Sheets or Slack.
 
 ## AI Productivity Tools
 
