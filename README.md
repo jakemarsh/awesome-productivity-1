@@ -111,6 +111,7 @@ Tools for managing files, documents, and digital assets.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
 - [Box](https://www.box.com/) — Enterprise content management platform.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted file collaboration platform.
+- [Scheduled Sheet Reports](https://addons.greatwork.company/sheets-email-reports) - Email a range, a tab or a whole Google Sheet on a schedule as a table, PDF, Excel or CSV. Pause any report, or stop them all, in one click.
 - [SharePoint](https://www.microsoft.com/microsoft-365/sharepoint) — Document management and collaboration platform.
 
 ## AI Productivity Tools
