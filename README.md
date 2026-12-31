@@ -89,6 +89,7 @@ Platforms that support teamwork and communication.
 - [Google Workspace](https://workspace.google.com/) — Productivity and collaboration suite.
 - [Microsoft Teams](https://www.microsoft.com/microsoft-teams) — Team collaboration platform.
 - [Slack](https://slack.com/) — Workplace communication platform.
+- [Texwell for Google Docs](https://addons.greatwork.company/docs-equations) - Texwell puts real LaTeX equations in Google Docs: live preview, click to edit, convert pasted chat answers, numbered display equations.
 - [Zoom](https://zoom.us/) — Video communication platform.
 - [Mattermost](https://mattermost.com/) — Open-source collaboration platform.
 
