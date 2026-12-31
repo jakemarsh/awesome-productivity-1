@@ -112,6 +112,7 @@ Tools for managing files, documents, and digital assets.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
 - [Box](https://www.box.com/) — Enterprise content management platform.
 - [Nextcloud](https://nextcloud.com/) — Self-hosted file collaboration platform.
+- [Pressferry for Framer](https://addons.greatwork.company/framer-wp-migrate) - Bring WordPress posts, pages, images and SEO fields into Framer CMS, with a redirect for every old address.
 - [SharePoint](https://www.microsoft.com/microsoft-365/sharepoint) — Document management and collaboration platform.
 
 ## AI Productivity Tools
