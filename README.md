@@ -108,6 +108,7 @@ Tools for automating repetitive work and business processes.
 
 Tools for managing files, documents, and digital assets.
 
+- [Copycull for Google Sheets](https://addons.greatwork.company/sheets-dedupe) - Find, highlight, merge or remove duplicate rows in Google Sheets and duplicate responses in Forms, with a preview and a backup first.
 - [Dropbox](https://www.dropbox.com/) — Cloud file storage and collaboration.
 - [Google Drive](https://drive.google.com/) — Cloud storage platform.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
