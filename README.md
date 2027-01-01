@@ -88,6 +88,7 @@ Platforms that support teamwork and communication.
 - [Discord](https://discord.com/) — Community and team communication platform.
 - [Google Workspace](https://workspace.google.com/) — Productivity and collaboration suite.
 - [Microsoft Teams](https://www.microsoft.com/microsoft-teams) — Team collaboration platform.
+- [Rowbell for Google Sheets](https://addons.greatwork.company/sheets-change-alerts) - Rowbell alerts you when a cell, row or condition in Google Sheets changes, showing the old value, the new value and who changed it.
 - [Slack](https://slack.com/) — Workplace communication platform.
 - [Zoom](https://zoom.us/) — Video communication platform.
 - [Mattermost](https://mattermost.com/) — Open-source collaboration platform.
