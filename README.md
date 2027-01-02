@@ -109,6 +109,7 @@ Tools for automating repetitive work and business processes.
 Tools for managing files, documents, and digital assets.
 
 - [Dropbox](https://www.dropbox.com/) — Cloud file storage and collaboration.
+- [Foliowell for HighLevel](https://hl.greatwork.company/docgen/) - Upload your Word template, add merge fields, and every CRM workflow makes a finished PDF or DOCX for the contact.
 - [Google Drive](https://drive.google.com/) — Cloud storage platform.
 - [Microsoft OneDrive](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage) — Microsoft cloud storage service.
 - [Box](https://www.box.com/) — Enterprise content management platform.
