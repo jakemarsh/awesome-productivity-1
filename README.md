@@ -61,6 +61,7 @@ Tools for capturing, organizing, and retrieving information.
 Scheduling and calendar management tools.
 
 - [Calendly](https://calendly.com/) — Scheduling automation platform.
+- [Cellendar for Google Sheets](https://addons.greatwork.company/sheets-calendar-sync) - Cellendar turns each Google Sheets row into a Google Calendar event and keeps both in sync, with no duplicates.
 - [Fantastical](https://flexibits.com/fantastical) — Calendar and task management application.
 - [Google Calendar](https://calendar.google.com/) — Cloud-based calendar platform.
 - [Microsoft Outlook Calendar](https://outlook.office.com/) — Calendar and scheduling platform.
