@@ -127,6 +127,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
 - [Take Dictation](https://takedictation.com/) – On-device macOS dictation application that inserts spoken English at the active cursor, with configurable voice input, spoken corrections, custom vocabulary, and rule-based text cleanup.
+- [Trafficledger for Google Sheets](https://addons.greatwork.company/sheets-ga4) - Trafficledger puts GA4 reports in Google Sheets: saved reports, comparisons, AND/OR filters and scheduled refresh.
 
 ## Learning Resources
 
