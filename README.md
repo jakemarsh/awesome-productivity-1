@@ -100,6 +100,7 @@ Tools for automating repetitive work and business processes.
 - [Make](https://www.make.com/) — Visual workflow automation platform.
 - [n8n](https://n8n.io/) — Open-source workflow automation platform.
 - [Power Automate](https://powerautomate.microsoft.com/) — Microsoft workflow automation service.
+- [Tidywell for Google Docs](https://addons.greatwork.company/docs-text-tools) - Sort lines, lists and tables, change case and clean up text in Google Docs. See every change before it happens and Undo any time.
 - [Zapier](https://zapier.com/) — No-code automation platform.
 - [Pipedream](https://pipedream.com/) — Event-driven workflow automation.
 - [Overdrive Lab Agent](https://overdrivelab.com/agents) – Hosted MCP connector for drafting, reviewing, scheduling, and publishing brand-specific social posts through compatible AI apps, with approval controls and support for X, Facebook, Instagram, Threads, and Bluesky.
