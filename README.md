@@ -126,6 +126,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
+- [Replacewell for Google Docs](https://addons.greatwork.company/docs-find-replace) - Find and replace for Google Docs: preview every match, replace by formatting, run many rules at once, Undo any run.
 - [Take Dictation](https://takedictation.com/) – On-device macOS dictation application that inserts spoken English at the active cursor, with configurable voice input, spoken corrections, custom vocabulary, and rule-based text cleanup.
 
 ## Learning Resources
