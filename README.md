@@ -126,6 +126,7 @@ AI-powered tools that support productivity and workflow optimization.
 - [Perplexity](https://www.perplexity.ai/) — AI-powered research and information discovery platform.
 - [NotebookLM](https://notebooklm.google/) — AI-powered notebook and research assistant.
 - [Orkas](https://orkas.ai/) — An open-source, local-first desktop workspace for turning project files and a goal into reports and editable presentations with coordinated specialist AI agents.
+- [Queryledger for Google Sheets](https://addons.greatwork.company/sheets-search-console) - Queryledger pulls Search Console performance data into Google Sheets and keeps a daily backup, so your history outlasts Google's 16 months.
 - [Take Dictation](https://takedictation.com/) – On-device macOS dictation application that inserts spoken English at the active cursor, with configurable voice input, spoken corrections, custom vocabulary, and rule-based text cleanup.
 
 ## Learning Resources
